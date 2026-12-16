@@ -2,6 +2,10 @@
 
 **An alternate history mod for Geoplanetical** · 1 January 1930 · 119 playable countries
 
+**[Download TRC 1.0 for Windows x64](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/download/v1.0/TRC-1.0-27445685-Windows-x64.zip)** · [Installation and requirements](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/tag/v1.0)
+
+Requires Geoplanetical 1.2.6 (Steam build 27445685) and Node.js 24.22.1. Start a new campaign.
+
 ## The world in January 1930
 
 The wealth of Assyria’s early industries financed the establishment of two dominions across the Atlantic, Ashuriyah in the north and Kar-Ashur in the south. African merchants and seafarers also crossed the Atlantic. Their settlements gave rise to the kingdoms of Kitala and Kalunga. In 1925, a dispute over convoy inspections and port privileges nearly brought Kalunga and the Dominion of Kar-Ashur to war.
@@ -28,9 +32,7 @@ The campaign begins in the aftermath of the 1929 crash. The opening economic con
 
 Major events appear as illustrated cards with their own musical arrangements. Selecting the title opens the corresponding newspaper article. 
 
-## Development status
+## Release information
 
-TRC 1.0 is in private testing on Windows with Geoplanetical 1.2.5, build 27358704. 
-
-- [Development notes and release plans](CHANGELOG.md)
+- [TRC 1.0 release notes](CHANGELOG.md)
 - [Report a problem or suggest a change](https://github.com/wlord164/The-Rising-Crescent-TRC-/issues/new/choose)

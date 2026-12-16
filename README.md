@@ -36,13 +36,13 @@ In this campaign, Bavaria had already joined the German Empire when Saxony’s a
 
 Each country opens with a national briefing. The office held by the player determines which records they can consult and which decisions they can take. A party leader may oppose a government policy without having the authority to reverse it.
 
-The **Industrial Depression** campaign begins in the aftermath of the 1929 crash. A loss of export orders affects the income of agricultural producers, while governments trying to finance public works face a shortage of credit. The opening economic conditions differ from country to country.
+The campaign begins in the aftermath of the 1929 crash. The opening economic conditions differ from country to country.
 
-Major events appear as illustrated cards with their own musical arrangements. Selecting the title opens the corresponding newspaper article. An occupation alone does not trigger a report of a completed territorial settlement.
+Major events appear as illustrated cards with their own musical arrangements. Selecting the title opens the corresponding newspaper article. 
 
 ## Development status
 
-TRC 1.0 is in private testing on Windows with Geoplanetical 1.2.5, build 27358704. The public download is pending. This repository contains the project overview, campaign footage and development notes.
+TRC 1.0 is in private testing on Windows with Geoplanetical 1.2.5, build 27358704. 
 
 - [Development notes and release plans](CHANGELOG.md)
 - [Report a problem or suggest a change](https://github.com/wlord164/The-Rising-Crescent-TRC-/issues/new/choose)

@@ -24,8 +24,6 @@ Persia’s rivalry with Assyria continues in the west. Further east, China, Japa
 
 [![Dream of Arminius, the illustrated event marking German reunification](media/german-settlement.jpg)](media/germany-reunited.mp4)
 
-**[Watch the 17-second campaign recording](media/germany-reunited.mp4)** 
-
 In this campaign, Bavaria had already joined the German Empire when Saxony’s accession took effect on 1 April 1953. The agreement brought fourteen Saxon provinces under the imperial government. The date and outcome belong to this campaign. Reunification is not predetermined.
 
 | 31 March 1953 | 1 April 1953 |

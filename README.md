@@ -1,10 +1,12 @@
-# The Rising Crescent
+# The Rising Crescent 1.0
 
 **An alternate history mod for Geoplanetical** · 1 January 1930 · 119 playable countries
 
-**[Download The Rising Crescent for Windows x64](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/latest/download/The-Rising-Crescent.exe)** · 547 KB
+**[Download The Rising Crescent for Windows x64](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/latest/download/The-Rising-Crescent.exe)**
 
 Put the launcher in its own writable folder. Open it, select **Install**, then **Play**. It downloads the required data automatically. Requires Geoplanetical 1.2.6 (Steam build 27445685) and 6 GB free. [Installation, updates and saves](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/latest)
+
+**Update game** installs a newer game package when available. Allow 5 GB of additional space. **Options → Update launcher** checks for a newer launcher, asks before replacing the EXE and saves a backup in **TRC Files**. Reopen **The-Rising-Crescent.exe** after updating. Both updates leave your profile in place. Windows x64 requires .NET Framework 4.8.
 
 ## The world in January 1930
 
@@ -28,11 +30,15 @@ Persia’s rivalry with Assyria continues in the west. Further east, China, Japa
 
 Each country opens with a national briefing. The office held by the player determines which records they can consult and which decisions they can take. A party leader may oppose a government policy without having the authority to reverse it.
 
-The campaign begins in the aftermath of the 1929 crash. The opening economic conditions differ from country to country.
+The campaign begins in the aftermath of the 1929 crash. Each of the 119 currencies has its own opening exchange rate. Select the currency in the top bar to change how amounts are displayed.
 
-Major events appear as illustrated cards with their own musical arrangements. Selecting the title opens the corresponding newspaper article. 
+Major events appear as illustrated cards with their own musical arrangements. Selecting the title opens the corresponding newspaper article.
+
+In a new campaign, historic disputes and partnerships affect relations over time. Russia and Ukraine begin under mutual trade embargoes, as do Assyria and Persia. Six other rivalries start with targeted export restrictions. A negotiated crisis settlement can end a rivalry and release its opening restrictions. A ceasefire alone does not erase the dispute.
+
+Open **Puppet** to see dependencies or **Bloc** to choose **Found a bloc**. Pick a name, choose compatible charter terms and invite signatories. Search by member country or press **J** to see the blocs map. New campaigns have nine opening blocs. Existing saves keep their memberships and diplomatic history. Twaddle opens on 1 January 2008.
 
 ## Release information
 
-- [TRC 1.0.1 release notes](CHANGELOG.md)
+- [TRC 1.0 release notes](CHANGELOG.md)
 - [Report a problem or suggest a change](https://github.com/wlord164/The-Rising-Crescent-TRC-/issues/new/choose)

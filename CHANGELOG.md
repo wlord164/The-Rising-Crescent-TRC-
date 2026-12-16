@@ -1,30 +1,26 @@
-# The Rising Crescent 1.0.1
+# The Rising Crescent 1.0
 
-**[Download The Rising Crescent for Windows x64](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/latest/download/The-Rising-Crescent.exe)** · 547 KB
+## Changes
 
-Choose one of 119 countries on 1 January 1930. Lead a government or enter the opposition, face the aftermath of the 1929 crash, and follow major events through illustrated cards and newspaper articles.
+- Russia and Ukraine begin under mutual trade embargoes, as do Assyria and Persia. Six other rivalries start with targeted export restrictions. A negotiated crisis settlement can end a rivalry and release its opening restrictions. A ceasefire alone does not erase the dispute.
+- Each of the 119 opening currencies has a distinct two-letter abbreviation, including WK for the Werkel. New campaigns open with distinct floating rates. Existing saves retain their own rates.
+- World Statistics shows one country per row. Choose an indicator to compare bars and exact values. Select a country to pin it while you browse.
+- The Research era selector sits alongside Search and Clear. The campaign loading screen uses the TRC artwork and shows the actual loading stage.
+- Housing → Buildings shows budgets in your selected currency. Unavailable projects show their date or research requirement. Changes to eligible programs can be funded independently.
+- The map symbol selector applies your preference to the globe.
+- New campaigns include the Kalunga–Nzadi Compact, Kongo Atlantic Council, Hellenic–Pontic League and Morocco–Tessalit Accord. Existing campaigns retain their memberships.
+- Choose **Found a bloc** in the Bloc directory. Search by member nation or press **J** to see active groups, including those founded during play. Names follow connected bloc territory across member borders.
+- Twaddle becomes available on 1 January 2008. Earlier campaigns keep the news archive.
+- Open a puppet bloc or another organization with a permanent chair without a calendar error.
+- The Charter step explains why Free trade and Customs union cannot be selected together. A separate message explains when the signatories represent too few trade parties. Organizations founded during play remain listed under Bloc after reloading.
+- Country names remain readable during monthly processing and in other panels that receive only a country identifier.
+- Country dossiers omit inactive scenario measures. Enacted measures retain readable titles.
+- Diplomacy map modes use the campaign’s blocs. The four unrelated modern membership shortcuts have been removed.
+- National guidance can recover on refresh after a failed request while the game is paused.
+- The launcher checks for game and launcher updates separately.
 
-### Install and play
+## Compatibility
 
-1. Put **The-Rising-Crescent.exe** in its own writable folder outside your Steam game. Allow **6 GB free** for installation. You need your own **Geoplanetical 1.2.6, Steam build 27445685**, on Windows x64 with .NET Framework 4.8.
-2. Open the launcher and select **Install**. It finds Steam, downloads about **434 MB** once, verifies the original game files and builds a separate installation. If detection fails, use **Options → Choose game folder**.
-3. Select **Play**. Keep the launcher beside **TRC Files** and use the same launcher next time.
+Windows x64, .NET Framework 4.8 and Geoplanetical 1.2.6 on Steam, build 27445685. Allow 6 GB for the first install. Start a new campaign for all nine opening blocs and the new diplomatic starting conditions. Existing compatible saves retain the memberships recorded in the campaign.
 
-The EXE is the only file you need to download yourself. The launcher handles the .trc data file. You can ignore GitHub’s source archives. No separate Node.js installation or terminal commands are needed.
-
-### What changed
-
-- A new launcher with the TRC flag artwork, automatic Steam detection and file verification.
-- The original loading tips, percentage and progress bar remain over the full-width flag background. Windows reduced motion suppresses moving CRT effects.
-- Removed the old economy label from player-facing text. Gameplay rules and the save format are unchanged.
-
-### Maintenance and saves
-
-- **Repair** restores missing or damaged game files using your original Steam files and a verified cache.
-- **Update** appears when a newer compatible stable package is available on this repository. The launcher installs it separately before switching versions. Allow another 5 GB of space.
-- **Options → Uninstall** removes installed game files and keeps your profile.
-- **Moving from 1.0** — install in a fresh folder. Start the game once and close it. To continue a compatible campaign, copy a separate save from the old `Profile/Data/trc-m5-v67/saves` into the same subfolder under **Options → Open profile**. Keep the original and use **Save As**. Older save schemas cannot be converted.
-
-### Verify the launcher
-
-This Windows launcher is unsigned. Download only from this repository. Its SHA-256 is `2eed72b6c9391adaae2fea9a730a02f1a48b79046e9e6ffe1a07362544e7d764`.
+**Update game** installs a newer game package when available. Allow 5 GB of additional space. **Options → Update launcher** checks for a newer launcher, asks before replacing the EXE and saves a backup in **TRC Files**. Reopen **The-Rising-Crescent.exe** after updating. Both updates leave your profile in place.

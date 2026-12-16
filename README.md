@@ -20,16 +20,6 @@ France lost its southern provinces to the Occitanian Federal Republic. Russia, w
 
 Persia’s rivalry with Assyria continues in the west. Further east, China, Japan and Magadha compete for influence. In Borneo, two governments are fighting a civil war. Across the Pacific, the Confederate Nation of Polynesia and the Republic of Polynesia each claim the right to govern the islands.
 
-## The German Settlement
-
-[![Dream of Arminius, the illustrated event marking German reunification](media/german-settlement.jpg)](media/germany-reunited.mp4)
-
-In this campaign, Bavaria had already joined the German Empire when Saxony’s accession took effect on 1 April 1953. The agreement brought fourteen Saxon provinces under the imperial government. The date and outcome belong to this campaign. Reunification is not predetermined.
-
-| 31 March 1953 | 1 April 1953 |
-| --- | --- |
-| ![Saxony remains a separate kingdom east of the German Empire](media/europe-before.jpg) | ![The German Empire following Saxony’s accession](media/europe-after.jpg) |
-
 ## Playing The Rising Crescent
 
 Each country opens with a national briefing. The office held by the player determines which records they can consult and which decisions they can take. A party leader may oppose a government policy without having the authority to reverse it.

@@ -1,6 +1,16 @@
 # The Rising Crescent 1.0
 
-## Changes
+## National Ambitions
+
+Each of the 119 starting countries has its own priorities. Governments weigh these against public support, the state of the economy and the risks of confrontation. A country with a territorial claim may spend years on recovery or accept a settlement.
+
+Russia can seek closer union with Mongolia and Belarus. Their governments can refuse. Incorporating Mongolia opens the possibility of Russian intervention in Manchuria, where Japan has undertaken to defend the kingdom. The timing and outcome depend on the campaign.
+
+Subject governments can seek independence when they have domestic backing. A negotiated change of government or status is separate from a party uprising. The Phoenician Revolution card requires a successful player-led uprising by an eligible party.
+
+If you already installed the earlier 1.0 before National Ambitions, download the current launcher into a **new empty folder**. Both builds have the same version number, so Update game will skip this replacement. Keep the old installation and saves. For a compatible save, launch the new copy once, close it, then copy the save into the new profile under **Data/trc-m5-v67/saves**. Use Load and Save As. AI priorities take effect on subsequent reviews. Start a new campaign for the complete opening setup.
+
+## Other changes
 
 - Russia and Ukraine begin under mutual trade embargoes, as do Assyria and Persia. Six other rivalries start with targeted export restrictions. A negotiated crisis settlement can end a rivalry and release its opening restrictions. A ceasefire alone does not erase the dispute.
 - Each of the 119 opening currencies has a distinct two-letter abbreviation, including WK for the Werkel. New campaigns open with distinct floating rates. Existing saves retain their own rates.

@@ -2,9 +2,9 @@
 
 **An alternate history mod for Geoplanetical** · 1 January 1930 · 119 playable countries
 
-**[Download TRC 1.0 for Windows x64](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/download/v1.0/TRC-1.0-27445685-Windows-x64.zip)** · [Installation and requirements](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/tag/v1.0)
+**[Download The Rising Crescent for Windows x64](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/latest/download/The-Rising-Crescent.exe)** · 547 KB
 
-Requires Geoplanetical 1.2.6 (Steam build 27445685) and Node.js 24.22.1. Start a new campaign.
+Put the launcher in its own writable folder. Open it, select **Install**, then **Play**. It downloads the required data automatically. Requires Geoplanetical 1.2.6 (Steam build 27445685) and 6 GB free. [Installation, updates and saves](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/latest)
 
 ## The world in January 1930
 
@@ -34,5 +34,5 @@ Major events appear as illustrated cards with their own musical arrangements. Se
 
 ## Release information
 
-- [TRC 1.0 release notes](CHANGELOG.md)
+- [TRC 1.0.1 release notes](CHANGELOG.md)
 - [Report a problem or suggest a change](https://github.com/wlord164/The-Rising-Crescent-TRC-/issues/new/choose)

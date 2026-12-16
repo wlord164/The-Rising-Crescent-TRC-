@@ -1,41 +1,30 @@
-# The Rising Crescent 1.0
+# The Rising Crescent 1.0.1
 
-Choose one of 119 countries on 1 January 1930. Read your national briefing, take office or lead the opposition, and guide your country through the aftermath of the 1929 crash. The campaign features 2,478 portraits and 23 illustrated events with music and linked newspaper articles.
+**[Download The Rising Crescent for Windows x64](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/latest/download/The-Rising-Crescent.exe)** · 547 KB
 
-**[Download TRC 1.0 for Windows x64](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/download/v1.0/TRC-1.0-27445685-Windows-x64.zip)**
-
-### Requirements
-
-- Your own clean copy of Geoplanetical 1.2.6, Steam build **27445685**. Setup checks the exact game files. Other builds and extra files in the source folder can prevent installation.
-- [Node.js 24.22.1 for Windows x64](https://nodejs.org/dist/v24.22.1/), the tested version.
-- A new writable folder separate from the original game and the extracted kit. Leave enough room for a second game copy during repairs.
+Choose one of 119 countries on 1 January 1930. Lead a government or enter the opposition, face the aftermath of the 1929 crash, and follow major events through illustrated cards and newspaper articles.
 
 ### Install and play
 
-1. Download **TRC-1.0-27445685-Windows-x64.zip** from Assets. GitHub’s automatic source archives contain the project page and media.
-2. Extract the entire ZIP. Open PowerShell in the extracted folder containing `setup.cjs`.
-3. Run the following commands, replacing the example paths with your own. Put the new destination first and the clean game folder second.
+1. Put **The-Rising-Crescent.exe** in its own writable folder outside your Steam game. Allow **6 GB free** for installation. You need your own **Geoplanetical 1.2.6, Steam build 27445685**, on Windows x64 with .NET Framework 4.8.
+2. Open the launcher and select **Install**. It finds Steam, downloads about **434 MB** once, verifies the original game files and builds a separate installation. If detection fails, use **Options → Choose game folder**.
+3. Select **Play**. Keep the launcher beside **TRC Files** and use the same launcher next time.
 
-```powershell
-node .\setup.cjs install "D:\Games\TRC 1.0" "D:\SteamLibrary\steamapps\common\Geoplanetical"
-node "D:\Games\TRC 1.0\play.cjs"
-```
+The EXE is the only file you need to download yourself. The launcher handles the .trc data file. You can ignore GitHub’s source archives. No separate Node.js installation or terminal commands are needed.
 
-4. Choose **New Game** and select a country and role. Use the second command for future launches.
+### What changed
 
-### Campaigns and recovery
+- A new launcher with the TRC flag artwork, automatic Steam detection and file verification.
+- The original loading tips, percentage and progress bar remain over the full-width flag background. Windows reduced motion suppresses moving CRT effects.
+- Removed the old economy label from player-facing text. Gameplay rules and the save format are unchanged.
 
-Start a new campaign. Keep older saves with their original game version. TRC stores your new profile in the destination folder. Keep the extracted kit for repairs and see `Guide.md` for repair, removal and recovery instructions. External mods are disabled in this edition.
+### Maintenance and saves
 
-### Changes for Geoplanetical 1.2.6
+- **Repair** restores missing or damaged game files using your original Steam files and a verified cache.
+- **Update** appears when a newer compatible stable package is available on this repository. The launcher installs it separately before switching versions. Allow another 5 GB of space.
+- **Options → Uninstall** removes installed game files and keeps your profile.
+- **Moving from 1.0** — install in a fresh folder. Start the game once and close it. To continue a compatible campaign, copy a separate save from the old `Profile/Data/trc-m5-v67/saves` into the same subfolder under **Options → Open profile**. Keep the original and use **Save As**. Older save schemas cannot be converted.
 
-- Integrated the wage hotfix while preserving regional economic rules.
-- Fixed startup, market settlement, route lookup and late-game treaty issues.
-- Corrected volcanic ash rendering and refreshed attendance in open trade congresses.
-- Updated English and French loading screens and improved Continue and Load behavior.
+### Verify the launcher
 
-Tested on one Windows x64 PC, including a fresh offline installation, campaign progression, saving and reopening.
-
-### ZIP SHA-256
-
-`7f84f3f4c063663ebd78c6e27f52c0a5e70f26b3132e459b211cd687f8094dc2`
+This Windows launcher is unsigned. Download only from this repository. Its SHA-256 is `2eed72b6c9391adaae2fea9a730a02f1a48b79046e9e6ffe1a07362544e7d764`.

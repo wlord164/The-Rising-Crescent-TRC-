@@ -1,7 +1,5 @@
 # The Rising Crescent 1.0
 
-## Industrial Depression
-
 The campaign begins on 1 January 1930. It includes 119 playable countries, individual national briefings, 2,478 TRC portraits and 23 illustrated event presentations.
 
 ### Current development build

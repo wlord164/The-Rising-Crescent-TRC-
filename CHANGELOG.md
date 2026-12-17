@@ -1,14 +1,22 @@
-# The Rising Crescent 1.0
+# The Rising Crescent 1.0.1
+
+## Opening conditions
+
+Factories left idle after the crash return to production gradually as credit recovers. Governments weigh the cost of sanctions and their relations with the other country when deciding whether to lift restrictions.
+
+The opening menus now hide space and internet services that belong to later years. Inactive cables no longer generate reports of damage. New campaigns also omit modern trading blocs and agreements inherited from the base game.
 
 ## National Ambitions
 
 Each of the 119 starting countries has its own priorities. Governments weigh these against public support, the state of the economy and the risks of confrontation. A country with a territorial claim may spend years on recovery or accept a settlement.
 
-Russia can seek closer union with Mongolia and Belarus. Their governments can refuse. Incorporating Mongolia opens the possibility of Russian intervention in Manchuria, where Japan has undertaken to defend the kingdom. The timing and outcome depend on the campaign.
+Germany can propose a common budget and shared institutions with Bavaria and Saxony. A federal charter requires approval at home and in the member states. The members can withhold consent, and a recession can delay accession.
+
+Russia can negotiate a charter with Belarus and Mongolia. A record of cooperation can build support for closer ties. Their governments can reject an offer or agree to local self-government and oppose full integration later. Incorporating Mongolia opens the possibility of Russian intervention in Manchuria, where Japan has undertaken to defend the kingdom.
 
 Subject governments can seek independence when they have domestic backing. A negotiated change of government or status is separate from a party uprising. The Phoenician Revolution card requires a successful player-led uprising by an eligible party.
 
-If you already installed the earlier 1.0 before National Ambitions, download the current launcher into a **new empty folder**. Both builds have the same version number, so Update game will skip this replacement. Keep the old installation and saves. For a compatible save, launch the new copy once, close it, then copy the save into the new profile under **Data/trc-m5-v67/saves**. Use Load and Save As. AI priorities take effect on subsequent reviews. Start a new campaign for the complete opening setup.
+Existing campaigns retain their agreements, repairs and previous decisions. Start a new campaign for the revised opening conditions.
 
 ## Other changes
 

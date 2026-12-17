@@ -1,4 +1,4 @@
-# The Rising Crescent 1.0.1
+# The Rising Crescent 1.0
 
 ## Opening conditions
 

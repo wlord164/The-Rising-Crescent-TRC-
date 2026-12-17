@@ -1,4 +1,4 @@
-# The Rising Crescent 1.0.1
+# The Rising Crescent 1.0
 
 **An alternate history mod for Geoplanetical** · 1 January 1930 · 119 playable countries
 
@@ -6,7 +6,9 @@
 
 Put the launcher in its own writable folder. Open it, select **Install**, then **Play**. It downloads the required data automatically. Requires Geoplanetical 1.2.6 (Steam build 27445685) and 6 GB free. [Installation, updates and saves](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/latest)
 
-**Update game** installs a newer game package when available. Allow 5 GB of additional space. **Options → Update launcher** checks for a newer launcher, asks before replacing the EXE and saves a backup in **TRC Files**. Reopen **The-Rising-Crescent.exe** after updating. Both updates leave your profile in place. Windows x64 requires .NET Framework 4.8.
+Windows x64 requires .NET Framework 4.8.
+
+If you tested the previous 1.0.1 build, close the game and launcher. Replace only **The-Rising-Crescent.exe** with the current download in the same folder. Open it and choose **Update game**. Allow 5 GB of extra space. Your profile stays in place. If you have an earlier build labeled 1.0, install in a new folder and keep the old one for your saves.
 
 ## The world in January 1930
 
@@ -52,5 +54,6 @@ Existing campaigns retain their agreements, repairs and previous decisions. Star
 
 ## Release information
 
-- [TRC 1.0.1 release notes](CHANGELOG.md)
-- [Report a problem or suggest a change](https://github.com/wlord164/The-Rising-Crescent-TRC-/issues/new/choose)
+- [TRC 1.0 release notes](CHANGELOG.md)
+- [Suggest a change](https://github.com/wlord164/The-Rising-Crescent-TRC-/issues/new?template=suggestion.md)
+- [Report a bug](https://github.com/wlord164/The-Rising-Crescent-TRC-/issues/new?template=bug-report.md)

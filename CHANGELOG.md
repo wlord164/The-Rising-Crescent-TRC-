@@ -2,6 +2,8 @@
 
 ## Opening conditions
 
+The Laws list now leaves out permits, appointments and other decisions that have no policy choices. Pending votes still appear. Figures and succession lists use the campaign date for ages. Children have a silhouette until they turn 18. Switching tabs as a panel opens no longer leaves the page blank.
+
 Factories left idle after the crash return to production gradually as credit recovers. Governments weigh the cost of sanctions and their relations with the other country when deciding whether to lift restrictions.
 
 The opening menus now hide space and internet services that belong to later years. Inactive cables no longer generate reports of damage. New campaigns also omit modern trading blocs and agreements inherited from the base game.

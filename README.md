@@ -54,6 +54,8 @@ Existing campaigns retain their agreements, repairs and previous decisions. Star
 
 ## Release information
 
+The current 1.0 package includes corrections to law lists, portraits, ages and menu navigation.
+
 - [TRC 1.0 release notes](CHANGELOG.md)
 - [Suggest a change](https://github.com/wlord164/The-Rising-Crescent-TRC-/issues/new?template=suggestion.md)
 - [Report a bug](https://github.com/wlord164/The-Rising-Crescent-TRC-/issues/new?template=bug-report.md)

@@ -1,3 +1,14 @@
+# The Rising Crescent 1.0.3
+
+For Geoplanetical 1.2.8, Steam build 27532959, on Windows x64.
+
+- Large tourism calculations now run across independent country groups. Smaller calculations and systems without available workers use the original calculation.
+- In a mature German campaign, the median time for two daily advances fell from 2.00 to 1.75 seconds. The updated HUD appeared in 1.83 seconds, down from 2.08 seconds.
+- These figures cover two runs per version in alternating order, from November 28 to November 30, 1932. The following monthly close took about 13 seconds on both versions. Results vary by hardware and campaign.
+- Campaign rules, player choices and the save format are unchanged.
+
+Back up your profile before updating. Choose **Update launcher**, approve it, reopen the launcher and select **Update game**. Keep early preview installations separate.
+
 # The Rising Crescent 1.0.2
 
 For Geoplanetical 1.2.8, Steam build 27532959, on Windows x64.

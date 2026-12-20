@@ -1,30 +1,30 @@
-# The Rising Crescent 1.0.2
+# The Rising Crescent 1.0.3
 
 **1 January 1930 · 119 playable countries · Windows x64**
 
-[Download the launcher](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/latest/download/The-Rising-Crescent.exe) from the [official release](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/latest). Check that it lists **1.0.2 for Geoplanetical 1.2.8, Steam build 27532959** before upgrading. Windows requires .NET Framework 4.8. Allow 6 GB of free space for installation and another 5 GB during updates.
+[Download the launcher](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/latest/download/The-Rising-Crescent.exe) from the [official release](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/latest). Check that it lists **1.0.3 for Geoplanetical 1.2.8, Steam build 27532959** before upgrading. Windows requires .NET Framework 4.8. Allow 6 GB of free space for installation and another 5 GB during updates.
 
-## What changed in 1.0.2
+## What changed in 1.0.3
 
-Major events load artwork and sound on demand. Support orders update after settlement. This release also fixes a Legislation dialog error during role changes and removes a duplicate portrait record from reloaded saves. See the [changelog](CHANGELOG.md) for details.
+Large tourism calculations now run in parallel. In a mature German campaign, two daily advances reached the updated HUD about 12% sooner. Month-end processing took about the same time. See the [changelog](CHANGELOG.md) for the test conditions.
 
 ## Install
 
 1. Put **The-Rising-Crescent.exe** in a writable local folder outside the Steam game. Windows may identify the unsigned launcher as an unknown publisher. Compare its SHA-256 with the official release.
-2. Open it and select **Install**. It finds the original game, downloads **TRC-1.0.2-Windows-x64.trc** and checks the files. If needed, select **Options → Choose game folder** and locate the folder containing Geoplanetical.exe. Keep your Steam game intact.
+2. Open it and select **Install**. It finds the original game, downloads **TRC-1.0.3-Windows-x64.trc** and checks the files. If needed, select **Options → Choose game folder** and locate the folder containing Geoplanetical.exe. Keep your Steam game intact.
 3. Select **Play**. Keep **TRC Files** beside the launcher. TRC uses a separate profile with external mods disabled. You need internet for installation and updates. The launcher handles the package and runtime for you.
 
-## Update from public 1.0 or 1.0.1
+## Update from public 1.0, 1.0.1 or 1.0.2
 
 Close the game. Use **Options → Open profile** and back up the entire profile, including **Data/trc-m5-v67/saves**, outside the installation. Keep the backup unchanged.
 
 1. Use **Options → Update launcher** and approve the replacement. The launcher keeps a backup in **TRC Files**. Close and reopen **The-Rising-Crescent.exe**.
 2. Choose **Update game** to install TRC. You may see the button without an announcement in the old launcher. The new launcher checks when opened and shows **TRC update available** and **Launcher update available** separately, with the installed and available versions. You can also use **Options → Check for updates**.
-3. If the update is unavailable, check the release page. You can download the current launcher and replace only the EXE in a public 1.0 or 1.0.1 folder when the game and launcher are closed. If a folder already contains an earlier preview called **1.0.1**, use a separate empty folder. Equal version numbers cannot distinguish those editions.
+3. If the update is unavailable, check the release page. You can download the current launcher and replace only the EXE in a public 1.0, 1.0.1 or 1.0.2 folder when the game and launcher are closed. If a folder already contains an earlier preview called **1.0.1**, use a separate empty folder. Equal version numbers cannot distinguish those editions.
 
 ## Saves and recovery
 
-Use a copy of a released TRC 1.0 or 1.0.1 campaign with save schema 67 and politics revision 61. For a fresh installation, launch once, close the game, then copy a saved game into the corresponding saves folder. Use **Load** followed by **Save As** in a new slot. Check your role, date, pending proposals and finances before continuing. When a policy was absent in 1.0 its initial value comes from the updated catalogue. Keep the original save. Earlier schemas, vanilla games and other mods are unsupported.
+Use a copy of a released TRC 1.0, 1.0.1 or 1.0.2 campaign with save schema 67 and politics revision 61. For a fresh installation, launch once, close the game, then copy a saved game into the corresponding saves folder. Use **Load** followed by **Save As** in a new slot. Check your role, date, pending proposals and finances before continuing. When a policy was absent in 1.0 its initial value comes from the updated catalogue. Keep the original save. Earlier schemas, vanilla games and other mods are unsupported.
 
 **Repair** checks managed files against the cached or downloaded package and the required Steam build. If Steam differs, stop and check the release requirements. If recovery fails, keep the old folder and profile, use a clean installation with the supported game and restore only compatible copies. For a failed launcher replacement, close it and restore the matching launcher backup from **TRC Files**. A launcher backup alone cannot downgrade a game or save.
 

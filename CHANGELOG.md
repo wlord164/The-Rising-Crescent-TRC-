@@ -1,3 +1,19 @@
+# The Rising Crescent 1.0.1
+
+Deposit links verify the province before opening a quote. The extraction summary refreshes after loading.
+
+See [issue #1](https://github.com/wlord164/The-Rising-Crescent-TRC-/issues/1) for the original report about values disappearing during law review.
+
+Renamed countries keep their official name visible below the custom name. Debt repayment amounts now match the final quote on the confirmation button. In a German Empire campaign, maximum pretrial detention changed from 24 to 23.75 months. The confirmation and vote showed the exact value. The new limit and the rural road speed limit survived saving, reloading and the next day. These checks cover specific campaigns and settings. Keep your original save.
+
+This maintenance update targets Geoplanetical 1.2.8, Steam build 27532959, on Windows x64.
+
+- Law review uses the field increment and the currency shown on screen. An entered amount and removing an allowance are separate actions. A review leaves existing law in force until the proposal succeeds.
+- The launcher tells you separately when a new game package or launcher is available. Each update remains optional.
+- The 1930 campaign retains its own research requirements, including road cameras and internet policy.
+
+Back up your profile. In public 1.0, choose **Options → Update launcher**, reopen the launcher, then select **Update game**. If you used a pre-release called 1.0.1, install into a separate empty folder and keep your previous installation. Use **Save As** on a copy of a compatible 1.0 save. See the guide for installation and recovery.
+
 # The Rising Crescent 1.0
 
 ## Opening conditions

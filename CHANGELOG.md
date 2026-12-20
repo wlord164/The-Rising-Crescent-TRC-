@@ -1,3 +1,15 @@
+# The Rising Crescent 1.0.2
+
+For Geoplanetical 1.2.8, Steam build 27532959, on Windows x64.
+
+- Major events load their original artwork and sound on demand. The main renderer script is 52% smaller.
+- Support orders refresh when market deliveries settle. Processing a busy list of orders takes less time.
+- Reloaded campaigns keep one authoritative portrait roster.
+- Switching between government and opposition after closing Legislation no longer triggers a dialog error.
+- The launcher checks update details and clears interrupted downloads before retrying.
+
+Back up your profile first. Update the launcher, reopen it, then select **Update game**. Public 1.0 and 1.0.1 saves remain supported. Keep early preview installations separate.
+
 # The Rising Crescent 1.0.1
 
 Deposit links verify the province before opening a quote. The extraction summary refreshes after loading.

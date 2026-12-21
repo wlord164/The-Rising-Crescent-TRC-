@@ -1,21 +1,20 @@
-# The Rising Crescent 1.0.5
+# The Rising Crescent 1.0.4
 
-For Geoplanetical 1.2.9, Steam build 27575319 on Windows x64.
-
-**Before updating, back up your entire profile.** The bundled Period rules module is required. Running it disables achievements for the campaign. If you prefer to play without code mods, keep 1.0.4 and your original saves.
+Geoplanetical 1.2.9 · Steam build 27575319 · Windows x64
 
 ## Changes
-- TRC now loads the 1930 map, political register, historical definitions, translations and search terms through the mod framework.
-- Movement responses, security operations, intelligence orders, individual bills, sanctions, extraction projects and operational war commands use the official API where it supports their terms. Frontline orders use the same checks for authority and outdated plans.
-- The game keeps government and opposition sponsorship separate. Multi-article bills still pass or fail together.
+- The historical map, portraits, route definitions, research eras and period rules now draw more of their data from the bundled module.
+- Settlement records preserve their historical names even where map labels differ.
+- The launcher recognizes earlier installations and keeps them separate from the updated files.
 
-## Getting started
-- New players only need The-Rising-Crescent.exe. Put it in an empty writable folder outside Steam and select Install.
-- On 1.0.4, close the game and use Options → Open profile to back up the whole folder. Choose Options → Update launcher, reopen it, then choose Update game.
-- Open Manage Mods, review Period rules and Antarctic register, then choose Allow this code if you agree. Restart TRC. Declining leaves campaigns locked.
-- Load a copy of your campaign and use Save As in a new slot. Keep pre-update saves separate for recovery with 1.0.4.
+## Install or update
+1. Back up your entire profile using the old launcher’s **Options → Open profile**. Close the game and launcher.
+2. Download **The-Rising-Crescent.exe** from this release. Existing players must replace the old launcher once, even if it shows the same version. Keep **TRC Files** in place. New players should use an empty writable folder outside Steam.
+3. Open the new launcher and choose **Update game** or **Install**. It downloads and verifies the package automatically.
+4. In **Manage Mods**, review **Period rules and Antarctic register**. Choose **Allow this code** if you agree, then restart TRC. This module is required and disables achievements for the campaign. If you decline, keep using your previous installation and original saves.
+5. Load a copy of your save and use **Save As** in a new slot. Keep the original for recovery.
 
-# The Rising Crescent 1.0.4
+## Earlier 1.0.4 changes
 
 For Windows x64 and the original Geoplanetical 1.2.9 Steam build 27575319.
 

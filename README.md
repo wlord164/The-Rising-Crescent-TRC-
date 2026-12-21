@@ -1,27 +1,22 @@
-# The Rising Crescent 1.0.5
+# The Rising Crescent 1.0.4
 
-**1 January 1930 · 119 playable countries · Windows x64**
+Geoplanetical 1.2.9 · Steam build 27575319 · Windows x64
 
-[Download the launcher](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/latest/download/The-Rising-Crescent.exe) from the [official release](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/latest). Check that it lists **1.0.5 for Geoplanetical 1.2.9, Steam build 27575319** before upgrading. Windows requires .NET Framework 4.8. Allow 6 GB of free space for installation and another 5 GB during updates.
+## Changes
+- The historical map, portraits, route definitions, research eras and period rules now draw more of their data from the bundled module.
+- Settlement records preserve their historical names even where map labels differ.
+- The launcher recognizes earlier installations and keeps them separate from the updated files.
 
-**Period rules is now required. Running the module disables achievements for that campaign.** Keep 1.0.4 and the original profile if you want to continue without code mods.
+[Download the launcher](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/latest/download/The-Rising-Crescent.exe) · [Official release](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/latest)
 
-## Install
+Requires .NET Framework 4.8. Allow 6 GB for installation plus 5 GB during updates. Compare the unsigned launcher hash with the release before running it.
 
-1. Put **The-Rising-Crescent.exe** in a writable local folder outside the Steam game. Windows may identify the unsigned launcher as an unknown publisher. Compare its SHA-256 with the official release.
-2. Open it and select **Install**. It finds the original game, downloads **TRC-1.0.5-Windows-x64.trc** and checks the files. If needed, select **Options → Choose game folder** and locate the folder containing Geoplanetical.exe. Keep your Steam game intact.
-3. Select **Play**. In **Manage Mods**, review **Period rules and Antarctic register**. Choose **Allow this code** if you agree. Restart TRC. Declining leaves new games, loading and continuing unavailable. Keep **TRC Files** beside the launcher.
-
-## Update from 1.0.4
-
-Close the game. Choose **Options → Open profile**. Copy the entire profile, including **Data/trc-m5-v67/saves**, outside the installation first. Keep this backup unchanged.
-1. Choose **Options → Update launcher**, approve the replacement and reopen the launcher.
-2. Select **Update game**. If needed, use **Options → Check for updates** or download the new launcher and replace only the closed EXE.
-3. Follow step 3 above. Load a copied save, check your role and pending decisions, and use **Save As** in a new slot.
-
-## Saves and recovery
-
-Use released TRC 1.0.4 or compatible 1.0.3 saves with schema 67 and politics revision 61. Keep original saves for use with the [1.0.4 release](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/tag/v1.0.4) in its own folder. Never overwrite your only copy. Loading newer saves in an older game is unsupported. Vanilla and other mods use different campaigns.
+## Install or update
+1. Back up your entire profile using the old launcher’s **Options → Open profile**. Close the game and launcher.
+2. Download **The-Rising-Crescent.exe** from this release. Existing players must replace the old launcher once, even if it shows the same version. Keep **TRC Files** in place. New players should use an empty writable folder outside Steam.
+3. Open the new launcher and choose **Update game** or **Install**. It downloads and verifies the package automatically.
+4. In **Manage Mods**, review **Period rules and Antarctic register**. Choose **Allow this code** if you agree, then restart TRC. This module is required and disables achievements for the campaign. If you decline, keep using your previous installation and original saves.
+5. Load a copy of your save and use **Save As** in a new slot. Keep the original for recovery.
 
 **Repair** checks managed files against the cached or downloaded package and the required Steam build. If Steam differs, stop and check the release requirements. If recovery fails, keep the old folder and profile, use a clean installation with the supported game and restore only compatible copies. For a failed launcher replacement, close it and restore the matching launcher backup from **TRC Files**. A launcher backup alone cannot downgrade a game or save.
 

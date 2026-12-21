@@ -2,25 +2,22 @@
 
 Geoplanetical 1.2.9 · Steam build 27575319 · Windows x64
 
-## Changes
-- The historical map, portraits, route definitions, research eras and period rules now draw more of their data from the bundled module.
-- Settlement records preserve their historical names even where map labels differ.
-- The launcher recognizes earlier installations and keeps them separate from the updated files.
+The 1930 campaign now includes period rules, historical data and the Antarctic register directly. No separate mod, permission prompt or restart is needed. TRC retains the game API for orders, rules and history. Campaign achievements remain disabled.
 
 ## Install or update
-1. Back up your entire profile using the old launcher’s **Options → Open profile**. Close the game and launcher.
-2. Download **The-Rising-Crescent.exe** from this release. Existing players must replace the old launcher once, even if it shows the same version. Keep **TRC Files** in place. New players should use an empty writable folder outside Steam.
-3. Open the new launcher and choose **Update game** or **Install**. It downloads and verifies the package automatically.
-4. In **Manage Mods**, review **Period rules and Antarctic register**. Choose **Allow this code** if you agree, then restart TRC. This module is required and disables achievements for the campaign. If you decline, keep using your previous installation and original saves.
-5. Load a copy of your save and use **Save As** in a new slot. Keep the original for recovery.
+[Download The-Rising-Crescent.exe](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/download/v1.0.4-play/The-Rising-Crescent.exe)
 
-## Earlier 1.0.4 changes
+- New players should put the launcher in an empty writable folder outside Steam. Choose **Install**, then **Play**.
+- Existing players should close TRC and replace the launcher in its current folder once, even if it shows 1.0.4. Keep **TRC Files**. Choose **Update game**, then **Play**.
 
-For Windows x64 and the original Geoplanetical 1.2.9 Steam build 27575319.
+Keep a profile backup and use Save As in a new slot for an older campaign. Keep your original saves with their previous installation.
 
-- Brings TRC’s 1930 campaign to the updated simulation, with coalition formation, Discoveries and rebel map tools.
-- Restores the International Zone of Antarctica label on the political globe. The zone retains its historical status without modern Antarctic settlement mechanics.
-- Adds the optional TRC period module in Manage Mods. It uses the game’s API for research and action restrictions and includes a read-only Antarctic register. Review the code warning first. Enabling code can disable achievements. Restart after changing permissions.
+## Also included in 1.0.4
+- Updated the 1930 campaign for coalition formation, Discoveries and rebel map tools.
+- Restored the International Zone of Antarctica label, adjusted its rotation and contrast, and kept historical sites separate from modern settlement mechanics.
+- Separated period data for historical names, portraits, routes, research and map labels. Kept settlement names independent of map labels.
+- Integrated the game API for research and action restrictions, order previews, history and seven order families. The earlier permission-based edition remains available for recovery.
+- Preserved earlier installations and added launcher recognition for the different packages carrying the same version number.
 
 # The Rising Crescent 1.0.3
 

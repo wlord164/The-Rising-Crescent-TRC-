@@ -2,21 +2,15 @@
 
 Geoplanetical 1.2.9 · Steam build 27575319 · Windows x64
 
-## Changes
-- The historical map, portraits, route definitions, research eras and period rules now draw more of their data from the bundled module.
-- Settlement records preserve their historical names even where map labels differ.
-- The launcher recognizes earlier installations and keeps them separate from the updated files.
-
-[Download the launcher](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/latest/download/The-Rising-Crescent.exe) · [Official release](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/latest)
-
-Requires .NET Framework 4.8. Allow 6 GB for installation plus 5 GB during updates. Compare the unsigned launcher hash with the release before running it.
+The 1930 campaign now includes period rules, historical data and the Antarctic register directly. No separate mod, permission prompt or restart is needed. TRC retains the game API for orders, rules and history. Campaign achievements remain disabled.
 
 ## Install or update
-1. Back up your entire profile using the old launcher’s **Options → Open profile**. Close the game and launcher.
-2. Download **The-Rising-Crescent.exe** from this release. Existing players must replace the old launcher once, even if it shows the same version. Keep **TRC Files** in place. New players should use an empty writable folder outside Steam.
-3. Open the new launcher and choose **Update game** or **Install**. It downloads and verifies the package automatically.
-4. In **Manage Mods**, review **Period rules and Antarctic register**. Choose **Allow this code** if you agree, then restart TRC. This module is required and disables achievements for the campaign. If you decline, keep using your previous installation and original saves.
-5. Load a copy of your save and use **Save As** in a new slot. Keep the original for recovery.
+[Download The-Rising-Crescent.exe](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/download/v1.0.4-play/The-Rising-Crescent.exe)
+
+- New players should put the launcher in an empty writable folder outside Steam. Choose **Install**, then **Play**.
+- Existing players should close TRC and replace the launcher in its current folder once, even if it shows 1.0.4. Keep **TRC Files**. Choose **Update game**, then **Play**.
+
+Keep a profile backup and use Save As in a new slot for an older campaign. Keep your original saves with their previous installation.
 
 **Repair** checks managed files against the cached or downloaded package and the required Steam build. If Steam differs, stop and check the release requirements. If recovery fails, keep the old folder and profile, use a clean installation with the supported game and restore only compatible copies. For a failed launcher replacement, close it and restore the matching launcher backup from **TRC Files**. A launcher backup alone cannot downgrade a game or save.
 

@@ -1,3 +1,11 @@
+# The Rising Crescent 1.0.4
+
+For Windows x64 and the original Geoplanetical 1.2.9 Steam build 27575319.
+
+- Brings TRC’s 1930 campaign to the updated simulation, with coalition formation, Discoveries and rebel map tools.
+- Restores the International Zone of Antarctica label on the political globe. The zone retains its historical status without modern Antarctic settlement mechanics.
+- Adds the optional TRC period module in Manage Mods. It uses the game’s API for research and action restrictions and includes a read-only Antarctic register. Review the code warning first. Enabling code can disable achievements. Restart after changing permissions.
+
 # The Rising Crescent 1.0.3
 
 For Geoplanetical 1.2.8, Steam build 27532959, on Windows x64.

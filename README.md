@@ -1,14 +1,15 @@
-# The Rising Crescent 1.0.6 for Geoplanetical 1.3.0
+# The Rising Crescent 1.0.5 Direct Play for Geoplanetical 1.3.0
 
 The January 1930 campaign now runs on the current Windows release. This update brings in the revised economy, construction, electricity, legislation, reports and military systems while keeping TRC’s historical rules, political roles and campaign choices. Single player only. Achievements stay disabled.
 
-**Windows x64** · Steam build 27629002 has the same Windows files as 27628655. The launcher and bundled guide identify the Windows build as 27628655. Only the macOS depot changed in the later release.
+**Windows x64** · Update Geoplanetical to 1.3.0 build 27629646 in Steam first. Returning immediately from New Game now keeps the main menu visible. This release includes the December 23 hotfix for trade agreements, dispute references and save recovery.
 
 ## Install or update
 
-[Download The-Rising-Crescent.exe](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/download/v1.0.6/The-Rising-Crescent.exe) and use a clean copy of Geoplanetical 1.3.0.
+[Download The-Rising-Crescent.exe](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/download/v1.0.5-play/The-Rising-Crescent.exe) and use a clean copy of Geoplanetical 1.3.0.
 
 - New players should put the launcher in an empty writable folder outside Steam. Choose **Install**, then **Play**.
+- **If you have 1.0.6 or the original 1.0.5**, download the linked launcher once. Older launchers cannot find this edition automatically. The new launcher recognizes both versions and installs into a separate 1.0.5-play folder.
 - Returning players should close TRC and back up their launcher and **TRC Files**. Replace the launcher in its existing folder first, keep **TRC Files**, then choose **Update game** and **Play**. The new launcher retains the previous reader.
 - The launcher downloads the 368 MB package. No Manage Mods step, permission prompt or restart is needed.
 
@@ -18,18 +19,14 @@ Open a copy and save in a new slot. The new economy may adjust prices and living
 
 ## Tested on Windows
 
-Clean install and upgrade from 1.0.4 Direct Play, profile preservation, repair, interrupted save recovery and rollback passed. Fresh and December 1932 campaigns each advanced three days across two desktop sessions with save and reload. A separate simulation advanced 26 days across New Year and reloaded. These checks cover selected orders and screens. They do not cover every nation or a full campaign.
+Tested a clean installation, an upgrade from 1.0.6, profile preservation, repair and rollback. A fresh German campaign and a December 1932 campaign each advanced, saved to a new slot and resumed after restarting. Testing covered selected campaigns and screens. Long campaigns and all countries have not been tested.
 
 ## SHA-256
 
 ```text
-9e39f8dac0e9fe70754e1a4ce0e25c84d434dd8020d4f4478ff8f91f5c8faed0  The-Rising-Crescent.exe
-90c8883f452f22fe30f62f696b7f3c907fe8ebc1c310a4f6020405c9774cf7a2  TRC-1.0.6-Windows-x64.trc
+f3080023488439856316c74b1db40ab095e56171dbef20d4a2b52594be6fb7d1  The-Rising-Crescent.exe
+a5ae566f8272a74fc6ffcf2d7d2762790ba470d0dec77c90934b86e16112d9bb  TRC-1.0.5-Windows-x64.trc
 ```
-
-**Repair** checks managed files against the cached or downloaded package and the required Steam build. If Steam differs, stop and check the release requirements. If recovery fails, keep the old folder and profile, use a clean installation with the supported game and restore only compatible copies. For a failed launcher replacement, close it and restore the matching launcher backup from **TRC Files**. A launcher backup alone cannot downgrade a game or save.
-
-**Options → Uninstall** removes managed game files and leaves the profile. Back up any personal files first.
 
 ## The world in January 1930
 

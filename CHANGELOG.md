@@ -1,3 +1,32 @@
+# The Rising Crescent 1.0.6 for Geoplanetical 1.3.0
+
+The January 1930 campaign now runs on the current Windows release. This update brings in the revised economy, construction, electricity, legislation, reports and military systems while keeping TRC’s historical rules, political roles and campaign choices. Single player only. Achievements stay disabled.
+
+**Windows x64** · Steam build 27629002 has the same Windows files as 27628655. The launcher and bundled guide identify the Windows build as 27628655. Only the macOS depot changed in the later release.
+
+## Install or update
+
+[Download The-Rising-Crescent.exe](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/download/v1.0.6/The-Rising-Crescent.exe) and use a clean copy of Geoplanetical 1.3.0.
+
+- New players should put the launcher in an empty writable folder outside Steam. Choose **Install**, then **Play**.
+- Returning players should close TRC and back up their launcher and **TRC Files**. Replace the launcher in its existing folder first, keep **TRC Files**, then choose **Update game** and **Play**. The new launcher retains the previous reader.
+- The launcher downloads the 368 MB package. No Manage Mods step, permission prompt or restart is needed.
+
+## Older campaigns
+
+Open a copy and save in a new slot. The new economy may adjust prices and living standards. Older saves may report automatic repairs, including air defence prices and a historical archive flag. Keep the originals. If installation is interrupted, use **Repair** with the supported Steam files. To return to the earlier version, close TRC and restore your complete backup in a separate folder. Use the original save there. Downgrading a newly written save is untested.
+
+## Tested on Windows
+
+Clean install and upgrade from 1.0.4 Direct Play, profile preservation, repair, interrupted save recovery and rollback passed. Fresh and December 1932 campaigns each advanced three days across two desktop sessions with save and reload. A separate simulation advanced 26 days across New Year and reloaded. These checks cover selected orders and screens. They do not cover every nation or a full campaign.
+
+## SHA-256
+
+```text
+9e39f8dac0e9fe70754e1a4ce0e25c84d434dd8020d4f4478ff8f91f5c8faed0  The-Rising-Crescent.exe
+90c8883f452f22fe30f62f696b7f3c907fe8ebc1c310a4f6020405c9774cf7a2  TRC-1.0.6-Windows-x64.trc
+```
+
 # The Rising Crescent 1.0.4
 
 Geoplanetical 1.2.9 · Steam build 27575319 · Windows x64

@@ -1,3 +1,33 @@
+# The Rising Crescent 1.0.7 | Direct Play
+
+**Geoplanetical 1.3.0 · Windows x64 · Steam build 27653674**
+
+The December 24 Steam update kept the same version number but changed the files TRC needs to install and repair the campaign. This release recognizes the new public build and loads the updated map, transport and law data. The January 1930 campaign still offers 119 countries and retains its single-player rules. Multiplayer is available in the base game only. Achievements remain disabled in TRC.
+
+## Install or update
+
+1. Update Geoplanetical on the public Steam branch. Close the game and TRC. Use the original, unmodified game files.
+2. [Download the Windows launcher](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/download/v1.0.7/The-Rising-Crescent.exe) or copy it from the [Steam Workshop item](https://steamcommunity.com/sharedfiles/filedetails/?id=3857570246). The launcher downloads the 368 MB campaign package automatically.
+3. **New players** should put the launcher in an empty writable folder outside Steam. Choose **Install**, then **Play**.
+4. **Returning players** should back up the launcher and **TRC Files** together. Replace only the launcher in its existing folder. Keep **TRC Files** in place, choose **Update game**, then **Play**. Save older campaigns in a new slot.
+
+TRC keeps its own installation. Allow 6 GB of free space for the new edition. You can skip Manage Mods. If detection fails, open **Options → Choose game folder** and select the original Geoplanetical folder.
+
+## Recovery
+
+Use **Repair** with the same Steam build. If you need to return to an older edition, close TRC and open your complete backup in a separate folder. Use the original save with its matching version. An older launcher alone cannot restore your campaign.
+
+## Windows checks
+
+Clean install, upgrade from 1.0.5 Direct Play, repair and rollback passed. The German Empire advanced from day 0 to 7 in a fresh campaign and from day 1073 to 1079 in a copied campaign. Both paused, saved, restarted and resumed. One launch continued without night lights after a timeout. This was a short stability check. Other countries and full campaigns remain untested.
+
+## SHA-256
+
+~~~text
+6eea882a929550f63b8ef2b4af47b6896bc3c7fd98c608b33ce219c93670a99a  The-Rising-Crescent.exe
+2b8e9291dee5240822acc8c63c763a4be4f53d565079c59d74904e07cc8eca16  TRC-1.0.7-Windows-x64.trc
+~~~
+
 # The Rising Crescent 1.0.5 Direct Play for Geoplanetical 1.3.0
 
 The January 1930 campaign now runs on the current Windows release. This update brings in the revised economy, construction, electricity, legislation, reports and military systems while keeping TRC’s historical rules, political roles and campaign choices. Single player only. Achievements stay disabled.

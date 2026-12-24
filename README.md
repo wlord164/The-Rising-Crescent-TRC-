@@ -1,32 +1,32 @@
-# The Rising Crescent 1.0.5 Direct Play for Geoplanetical 1.3.0
+# The Rising Crescent 1.0.7 | Direct Play
 
-The January 1930 campaign now runs on the current Windows release. This update brings in the revised economy, construction, electricity, legislation, reports and military systems while keeping TRC’s historical rules, political roles and campaign choices. Single player only. Achievements stay disabled.
+**Geoplanetical 1.3.0 · Windows x64 · Steam build 27653674**
 
-**Windows x64** · Update Geoplanetical to 1.3.0 build 27629646 in Steam first. Returning immediately from New Game now keeps the main menu visible. This release includes the December 23 hotfix for trade agreements, dispute references and save recovery.
+The December 24 Steam update kept the same version number but changed the files TRC needs to install and repair the campaign. This release recognizes the new public build and loads the updated map, transport and law data. The January 1930 campaign still offers 119 countries and retains its single-player rules. Multiplayer is available in the base game only. Achievements remain disabled in TRC.
 
 ## Install or update
 
-[Download The-Rising-Crescent.exe](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/download/v1.0.5-play/The-Rising-Crescent.exe) and use a clean copy of Geoplanetical 1.3.0.
+1. Update Geoplanetical on the public Steam branch. Close the game and TRC. Use the original, unmodified game files.
+2. [Download the Windows launcher](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/download/v1.0.7/The-Rising-Crescent.exe) or copy it from the [Steam Workshop item](https://steamcommunity.com/sharedfiles/filedetails/?id=3857570246). The launcher downloads the 368 MB campaign package automatically.
+3. **New players** should put the launcher in an empty writable folder outside Steam. Choose **Install**, then **Play**.
+4. **Returning players** should back up the launcher and **TRC Files** together. Replace only the launcher in its existing folder. Keep **TRC Files** in place, choose **Update game**, then **Play**. Save older campaigns in a new slot.
 
-- New players should put the launcher in an empty writable folder outside Steam. Choose **Install**, then **Play**.
-- **If you have 1.0.6 or the original 1.0.5**, download the linked launcher once. Older launchers cannot find this edition automatically. The new launcher recognizes both versions and installs into a separate 1.0.5-play folder.
-- Returning players should close TRC and back up their launcher and **TRC Files**. Replace the launcher in its existing folder first, keep **TRC Files**, then choose **Update game** and **Play**. The new launcher retains the previous reader.
-- The launcher downloads the 368 MB package. No Manage Mods step, permission prompt or restart is needed.
+TRC keeps its own installation. Allow 6 GB of free space for the new edition. You can skip Manage Mods. If detection fails, open **Options → Choose game folder** and select the original Geoplanetical folder.
 
-## Older campaigns
+## Recovery
 
-Open a copy and save in a new slot. The new economy may adjust prices and living standards. Older saves may report automatic repairs, including air defence prices and a historical archive flag. Keep the originals. If installation is interrupted, use **Repair** with the supported Steam files. To return to the earlier version, close TRC and restore your complete backup in a separate folder. Use the original save there. Downgrading a newly written save is untested.
+Use **Repair** with the same Steam build. If you need to return to an older edition, close TRC and open your complete backup in a separate folder. Use the original save with its matching version. An older launcher alone cannot restore your campaign.
 
-## Tested on Windows
+## Windows checks
 
-Tested a clean installation, an upgrade from 1.0.6, profile preservation, repair and rollback. A fresh German campaign and a December 1932 campaign each advanced, saved to a new slot and resumed after restarting. Testing covered selected campaigns and screens. Long campaigns and all countries have not been tested.
+Clean install, upgrade from 1.0.5 Direct Play, repair and rollback passed. The German Empire advanced from day 0 to 7 in a fresh campaign and from day 1073 to 1079 in a copied campaign. Both paused, saved, restarted and resumed. One launch continued without night lights after a timeout. This was a short stability check. Other countries and full campaigns remain untested.
 
 ## SHA-256
 
-```text
-f3080023488439856316c74b1db40ab095e56171dbef20d4a2b52594be6fb7d1  The-Rising-Crescent.exe
-a5ae566f8272a74fc6ffcf2d7d2762790ba470d0dec77c90934b86e16112d9bb  TRC-1.0.5-Windows-x64.trc
-```
+~~~text
+6eea882a929550f63b8ef2b4af47b6896bc3c7fd98c608b33ce219c93670a99a  The-Rising-Crescent.exe
+2b8e9291dee5240822acc8c63c763a4be4f53d565079c59d74904e07cc8eca16  TRC-1.0.7-Windows-x64.trc
+~~~
 
 ## The world in January 1930
 

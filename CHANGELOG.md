@@ -1,3 +1,42 @@
+# The Rising Crescent 1.0.8 | Direct Play
+
+**Geoplanetical 1.3.1 · Windows x64 · Steam build 27688700**
+
+## What changed
+
+- Install and repair TRC with the new public Steam build. The launcher keeps your previous edition and uses the updated game files to build a separate installation.
+- In **Politics → My Party → Party Congress**, choose one of 15 options under **Declared ideology** and select **Apply**. Your choice stays with that party after loading a save. You need party management authority and a seated Congress.
+- Your declaration changes the public label. Your platform, schools, delegate seats and votes stay intact. The largest school and its delegate count remain visible.
+- All six party tabs use equal widths and consistent spacing. The controls stack in narrow panels to keep long names readable.
+
+TRC retains its January 1930 campaign with 119 starting countries and its own simulation. This release supports the new game build without adding every new vanilla feature. TRC remains single-player and achievements stay disabled.
+
+## Install or update
+
+1. Close the game and TRC. Update Geoplanetical on the public Steam branch. Use original game files and allow 6 GB of free space.
+2. [Download the Windows launcher](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/download/v1.0.8/The-Rising-Crescent.exe) or copy **The-Rising-Crescent.exe** from the [Steam Workshop item](https://steamcommunity.com/sharedfiles/filedetails/?id=3857570246) in **steamapps/workshop/content/940230/3857570246**. The launcher downloads the [368 MB campaign package](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/download/v1.0.8/TRC-1.0.8-Windows-x64.trc) automatically.
+3. **New players** should put the launcher in an empty writable folder outside Steam. Select **Install** and then **Play**.
+4. **Returning players** should back up the launcher and **TRC Files** together. Replace only the launcher in its existing folder. Keep **TRC Files** in place. Select **Update game** and then **Play**. Save older campaigns in a new slot.
+
+Use the TRC launcher to play. You can skip Manage Mods. If detection fails, use **Options → Choose game folder** and select your original Geoplanetical folder.
+
+## Recovery
+
+Choose **Repair** with the supported Steam build. To return to an earlier version, close TRC and open your complete backup in a separate folder. Use your original save with its matching version.
+
+## Windows checks
+
+Clean install, upgrade from 1.0.7, repair, rollback and interrupted-save recovery passed. The simulation accepted all 15 choices and rejected eight invalid or stale requests.
+
+The German Empire advanced from day 0 to 7 in a fresh campaign and from day 1073 to 1080 in a copied campaign. Both campaigns kept their new declarations, treasury and dates through a save and restart. The six party tabs and the longest ideology label fit at panel widths of 340, 640 and 672 pixels. One canceled media request during a save did not affect reloading or play. This was a brief stability test.
+
+## SHA-256
+
+~~~text
+8ce7ac2cb5639eaa404c7b73045c3e6ce106cb9abff4ac04c9e0adbcb31827a4  The-Rising-Crescent.exe
+f1e4dffda63366facaae627f4b9ca61f84bfd297bc78ed685bba59c0d70332f6  TRC-1.0.8-Windows-x64.trc
+~~~
+
 # The Rising Crescent 1.0.7 | Direct Play
 
 **Geoplanetical 1.3.0 · Windows x64 · Steam build 27653674**

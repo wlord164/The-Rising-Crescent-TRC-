@@ -1,3 +1,55 @@
+# The Rising Crescent 1.0.10 | Automatic satellite display
+
+**Geoplanetical 1.3.2 · Windows x64 · Steam build 27758665**
+
+Satellites now appear automatically after deployment. This revision starts **Orbital satellites** on for all players, including upgrades. If you previously hid them, switch them off again in Settings. TRC remembers your choice.
+
+## Space research and operations
+
+- Players and AI need their own research and launch access. The Space menu opens in the orbital era. Stations require orbital launch and crewed operations. The largest design also needs closed-loop life support.
+- Build and name three sizes of station. Add labs, quarters and tanks. Share seats and arrange transport. Crews stand down if flights stop.
+- Seven research projects cover asteroid mining, scouting, orbital refining, nuclear propulsion and three cargo upgrades. Each upgrade adds 1,000 tonnes per trip from the Moon, Mars or asteroids. The first new projects become eligible in 2032 after their prerequisites.
+- Send uncrewed fleets to seven named asteroids and temporary discoveries. Sell cargo, repeat profitable trips and respond to impact hazards. Deliberate attacks can bring diplomatic consequences.
+- Mix light, medium and heavy satellites and compare coverage, bandwidth and launch time before ordering.
+
+## Land combat
+
+Fixed a simulation crash when opposing formations exchanged fire. The fix applies to all countries. Players on 1.0.8 or 1.0.9 should update and load a save from before the crash.
+
+## Space on the 1930 map
+
+- Completed stations appear in orbit after construction. The campaign opens without the ISS, Tiangong, modern launch centers or satellite constellations.
+- Only countries with the technology and deployed satellites contribute models. Research, construction and queued launches alone leave the sky empty. The models disappear as fleets retire.
+- Moon and Mars bases need an owner and completed modules to appear. Reservations and plans stay off the map.
+
+The launcher installs and repairs TRC from the updated game. The January 1930 campaign retains its 119 starting countries, Party Congress and single-player simulation. Achievements remain disabled.
+
+## Install or update
+
+**Already using 1.0.10?** Download the revised launcher below. The old launcher cannot discover a same-version release. Keep your TRC Files folder.
+
+1. Close the game and TRC. Update Geoplanetical on the public Steam branch. Use original game files and allow 6 GB of free space.
+2. [Download the Windows launcher](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/download/v1.0.10-orbit/The-Rising-Crescent.exe) or copy **The-Rising-Crescent.exe** from the [Steam Workshop item](https://steamcommunity.com/sharedfiles/filedetails/?id=3857570246) in **steamapps/workshop/content/940230/3857570246**. The launcher downloads the [campaign package](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/download/v1.0.10-orbit/TRC-1.0.10-Windows-x64.trc) automatically.
+3. **New players** should put the launcher in an empty writable folder outside Steam. Select **Install** and then **Play**.
+4. **Returning players** should back up the launcher and **TRC Files** together. Replace only the launcher in its existing folder. Keep **TRC Files** in place. Select **Update game** and then **Play**. Save older campaigns in a new slot.
+
+Use the TRC launcher to play. You can skip Manage Mods. If detection fails, use **Options → Choose game folder** and select your original Geoplanetical folder.
+
+## Recovery
+
+Choose **Repair** with the supported Steam build. To return to an earlier version, close TRC and open your complete backup in a separate folder. Use your original save with its matching version.
+
+## Windows checks
+
+Clean installation, upgrade from the preceding 1.0.10 space release, repair, rollback, saving and reloading passed. A short 1930 run checked the empty map. A controlled test checked the display as the deployed count changed from three to one to zero, and confirmed that hiding satellites persists after restarting. The simulation is unchanged from the previous space release.
+
+## SHA-256
+
+~~~text
+3d9d2deebe30d5acedcf5384a7d3e60d8d8663e99c3f7c47962bca0dd5db67d9  The-Rising-Crescent.exe
+58223756c8cce1a04351179cdab6df80b03e2bce895d58476ec36fd860bcdb57  TRC-1.0.10-Windows-x64.trc
+~~~
+
 # The Rising Crescent 1.0.10 | Space update
 
 **Geoplanetical 1.3.2 · Windows x64 · Steam build 27758665**

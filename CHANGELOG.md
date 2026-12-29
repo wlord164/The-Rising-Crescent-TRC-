@@ -1,3 +1,39 @@
+# The Rising Crescent 1.0.9 | Direct Play
+
+**Geoplanetical 1.3.2 · Windows x64 · Steam build 27758665**
+
+## Space on the 1930 map
+
+- The campaign opens without the ISS, Tiangong, modern launch centers or satellite constellations.
+- **Orbital satellites** defaults to off. Turn it on in Settings to see satellites once a country has the technology and has deployed them. Research, construction and queued launches alone leave the sky empty. The models disappear as fleets retire.
+- Moon and Mars bases need an owner and completed modules to appear. Reservations and plans stay off the map.
+
+The launcher installs and repairs TRC from the updated game. The January 1930 campaign retains its 119 starting countries, Party Congress and single-player simulation. The new vanilla station construction and asteroid mining systems are unavailable in TRC. Achievements remain disabled.
+
+## Install or update
+
+1. Close the game and TRC. Update Geoplanetical on the public Steam branch. Use original game files and allow 6 GB of free space.
+2. [Download the Windows launcher](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/download/v1.0.9/The-Rising-Crescent.exe) or copy **The-Rising-Crescent.exe** from the [Steam Workshop item](https://steamcommunity.com/sharedfiles/filedetails/?id=3857570246) in **steamapps/workshop/content/940230/3857570246**. The launcher downloads the [368 MB campaign package](https://github.com/wlord164/The-Rising-Crescent-TRC-/releases/download/v1.0.9/TRC-1.0.9-Windows-x64.trc) automatically.
+3. **New players** should put the launcher in an empty writable folder outside Steam. Select **Install** and then **Play**.
+4. **Returning players** should back up the launcher and **TRC Files** together. Replace only the launcher in its existing folder. Keep **TRC Files** in place. Select **Update game** and then **Play**. Save older campaigns in a new slot.
+
+Use the TRC launcher to play. You can skip Manage Mods. If detection fails, use **Options → Choose game folder** and select your original Geoplanetical folder.
+
+## Recovery
+
+Choose **Repair** with the supported Steam build. To return to an earlier version, close TRC and open your complete backup in a separate folder. Use your original save with its matching version.
+
+## Windows checks
+
+Clean installation, upgrade from 1.0.8, repair, rollback and interrupted-save recovery passed. A brief German Empire stress test covered days 0–8 and 1073–1079 with saves, restarts and continued play. A separate renderer test used simulated fleets of three, one and zero satellites. This was a short stability check. Full campaigns and multiplayer were outside its scope.
+
+## SHA-256
+
+~~~text
+bdee9e1ba1dae36e755268dc5f0d1dcefcd605fe1078f0b80a4a7348ef9c54ca  The-Rising-Crescent.exe
+ee3539018fc66c744dcc01b21b377c374463e89b8bc23e43ac97e9db9862308f  TRC-1.0.9-Windows-x64.trc
+~~~
+
 # The Rising Crescent 1.0.8 | Direct Play
 
 **Geoplanetical 1.3.1 · Windows x64 · Steam build 27688700**
